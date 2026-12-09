@@ -7094,4 +7094,69 @@ DESCRIPTION:Через 15 минут: Архитектура компью
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Архитектура компьютера (Лекции)
+DTSTART:20261223T095000
+DTEND:20261223T112000
+UID:pair-48794738590@itmo.ru
+DESCRIPTION:Преподаватель: Пенской Александр 
+ Владимирович\nСсылка: https://itmo.ktalk.ru/flow_93724
+LOCATION:Дистанционный 
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра пара: Архитектура компьюте
+ ра
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 2 часа: Архитектура компьюте
+ ра
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 1 час: Архитектура компьютер
+ а
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 15 минут: Архитектура компью
+ тера
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Теория вероятностей (Практические з
+ анятия)
+DTSTART:20261223T133000
+DTEND:20261223T150000
+UID:pair-48798168871@itmo.ru
+DESCRIPTION:Преподаватель: Кудашов Вячеслав Н
+ иколаевич
+LOCATION:Кронверкский пр.\, д.49\, лит.А\, ауд. 2306
+ /2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра пара: Теория вероятностей
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 2 часа: Теория вероятностей
+TRIGGER:-PT2H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 1 час: Теория вероятностей
+TRIGGER:-PT1H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 15 минут: Теория вероятносте
+ й
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
